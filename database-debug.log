@@ -1,0 +1,4 @@
+10:20:52.820 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+10:20:53.113 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+10:21:00.538 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO com.firebase.core.namespace.NamespaceActor - smartmat-reminder-default-rtdb successfully activated FBKV (SurveyIdle(0)) wait: 269ms, init: 0ms
+10:21:00.688 [NamespaceSystem-blocking-namespace-operation-dispatcher-7] INFO com.firebase.core.namespace.StateManager - Namespace smartmat-reminder-default-rtdb status Active to Active
